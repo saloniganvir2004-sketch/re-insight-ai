@@ -1,0 +1,250 @@
+{
+  "model_name": "LightGBM (Gradient Boosting)",
+  "samples_explained": 250,
+  "base_value": -1.470597,
+  "top_features": [
+    {
+      "rank": 1,
+      "feature_index": 637,
+      "feature_name": "header_characteristics_hash_00",
+      "feature_group": "COFF/PE Header",
+      "mean_abs_shap": 0.958813,
+      "mean_signed_shap": 0.312372
+    },
+    {
+      "rank": 2,
+      "feature_index": 626,
+      "feature_name": "header_coff_timestamp",
+      "feature_group": "COFF/PE Header",
+      "mean_abs_shap": 0.874838,
+      "mean_signed_shap": 0.214581
+    },
+    {
+      "rank": 3,
+      "feature_index": 2359,
+      "feature_name": "datadir_certificate_table_size",
+      "feature_group": "PE Data Directories",
+      "mean_abs_shap": 0.445634,
+      "mean_signed_shap": 0.062326
+    },
+    {
+      "rank": 4,
+      "feature_index": 691,
+      "feature_name": "section_rx_count",
+      "feature_group": "Section Metadata",
+      "mean_abs_shap": 0.243773,
+      "mean_signed_shap": 0.08151
+    },
+    {
+      "rank": 5,
+      "feature_index": 2355,
+      "feature_name": "datadir_resource_table_size",
+      "feature_group": "PE Data Directories",
+      "mean_abs_shap": 0.233867,
+      "mean_signed_shap": 0.022406
+    },
+    {
+      "rank": 6,
+      "feature_index": 615,
+      "feature_name": "strings_mz_headers",
+      "feature_group": "String Statistics",
+      "mean_abs_shap": 0.135322,
+      "mean_signed_shap": 0.039285
+    },
+    {
+      "rank": 7,
+      "feature_index": 2364,
+      "feature_name": "datadir_debug_rva",
+      "feature_group": "PE Data Directories",
+      "mean_abs_shap": 0.134646,
+      "mean_signed_shap": 0.00969
+    },
+    {
+      "rank": 8,
+      "feature_index": 655,
+      "feature_name": "header_subsystem_hash_08",
+      "feature_group": "COFF/PE Header",
+      "mean_abs_shap": 0.132633,
+      "mean_signed_shap": 0.01694
+    },
+    {
+      "rank": 9,
+      "feature_index": 32,
+      "feature_name": "byte_hist_032",
+      "feature_group": "Byte & Entropy Histograms",
+      "mean_abs_shap": 0.121077,
+      "mean_signed_shap": 0.046164
+    },
+    {
+      "rank": 10,
+      "feature_index": 685,
+      "feature_name": "header_sizeof_code",
+      "feature_group": "COFF/PE Header",
+      "mean_abs_shap": 0.11358,
+      "mean_signed_shap": 0.014289
+    },
+    {
+      "rank": 11,
+      "feature_index": 2360,
+      "feature_name": "datadir_certificate_table_rva",
+      "feature_group": "PE Data Directories",
+      "mean_abs_shap": 0.110358,
+      "mean_signed_shap": -0.00054
+    },
+    {
+      "rank": 12,
+      "feature_index": 511,
+      "feature_name": "byte_entropy_e15_b15",
+      "feature_group": "Byte & Entropy Histograms",
+      "mean_abs_shap": 0.109576,
+      "mean_signed_shap": 0.021958
+    },
+    {
+      "rank": 13,
+      "feature_index": 505,
+      "feature_name": "byte_entropy_e15_b09",
+      "feature_group": "Byte & Entropy Histograms",
+      "mean_abs_shap": 0.104017,
+      "mean_signed_shap": 0.016693
+    },
+    {
+      "rank": 14,
+      "feature_index": 2354,
+      "feature_name": "datadir_import_table_rva",
+      "feature_group": "PE Data Directories",
+      "mean_abs_shap": 0.101543,
+      "mean_signed_shap": 0.064907
+    },
+    {
+      "rank": 15,
+      "feature_index": 2363,
+      "feature_name": "datadir_debug_size",
+      "feature_group": "PE Data Directories",
+      "mean_abs_shap": 0.096458,
+      "mean_signed_shap": 0.012762
+    },
+    {
+      "rank": 16,
+      "feature_index": 1060,
+      "feature_name": "imports_library_hash_117",
+      "feature_group": "Imported Libraries & APIs",
+      "mean_abs_shap": 0.089304,
+      "mean_signed_shap": 0.045466
+    },
+    {
+      "rank": 17,
+      "feature_index": 930,
+      "feature_name": "section_entry_props_hash_37",
+      "feature_group": "Section Metadata",
+      "mean_abs_shap": 0.088257,
+      "mean_signed_shap": 0.057937
+    },
+    {
+      "rank": 18,
+      "feature_index": 2351,
+      "feature_name": "datadir_export_table_size",
+      "feature_group": "PE Data Directories",
+      "mean_abs_shap": 0.086491,
+      "mean_signed_shap": 0.008199
+    },
+    {
+      "rank": 19,
+      "feature_index": 683,
+      "feature_name": "header_major_subsystem_version",
+      "feature_group": "COFF/PE Header",
+      "mean_abs_shap": 0.082375,
+      "mean_signed_shap": -0.000677
+    },
+    {
+      "rank": 20,
+      "feature_index": 578,
+      "feature_name": "strings_char_dist_5f",
+      "feature_group": "String Statistics",
+      "mean_abs_shap": 0.071858,
+      "mean_signed_shap": -0.035159
+    },
+    {
+      "rank": 21,
+      "feature_index": 21,
+      "feature_name": "byte_hist_021",
+      "feature_group": "Byte & Entropy Histograms",
+      "mean_abs_shap": 0.071409,
+      "mean_signed_shap": 0.011811
+    },
+    {
+      "rank": 22,
+      "feature_index": 836,
+      "feature_name": "section_vsize_hash_43",
+      "feature_group": "Section Metadata",
+      "mean_abs_shap": 0.069276,
+      "mean_signed_shap": -0.002459
+    },
+    {
+      "rank": 23,
+      "feature_index": 509,
+      "feature_name": "byte_entropy_e15_b13",
+      "feature_group": "Byte & Entropy Histograms",
+      "mean_abs_shap": 0.067159,
+      "mean_signed_shap": 0.031753
+    },
+    {
+      "rank": 24,
+      "feature_index": 570,
+      "feature_name": "strings_char_dist_57",
+      "feature_group": "String Statistics",
+      "mean_abs_shap": 0.065274,
+      "mean_signed_shap": 0.010826
+    },
+    {
+      "rank": 25,
+      "feature_index": 192,
+      "feature_name": "byte_hist_192",
+      "feature_group": "Byte & Entropy Histograms",
+      "mean_abs_shap": 0.063943,
+      "mean_signed_shap": -0.003031
+    }
+  ],
+  "group_importance": [
+    {
+      "feature_group": "Byte & Entropy Histograms",
+      "total_mean_abs_shap": 4.671976,
+      "share_percent": 37.95
+    },
+    {
+      "feature_group": "COFF/PE Header",
+      "total_mean_abs_shap": 2.444583,
+      "share_percent": 19.86
+    },
+    {
+      "feature_group": "String Statistics",
+      "total_mean_abs_shap": 1.631836,
+      "share_percent": 13.26
+    },
+    {
+      "feature_group": "PE Data Directories",
+      "total_mean_abs_shap": 1.521683,
+      "share_percent": 12.36
+    },
+    {
+      "feature_group": "Imported Libraries & APIs",
+      "total_mean_abs_shap": 1.086468,
+      "share_percent": 8.83
+    },
+    {
+      "feature_group": "Section Metadata",
+      "total_mean_abs_shap": 0.787038,
+      "share_percent": 6.39
+    },
+    {
+      "feature_group": "General File Info",
+      "total_mean_abs_shap": 0.161833,
+      "share_percent": 1.31
+    },
+    {
+      "feature_group": "Exported Symbols",
+      "total_mean_abs_shap": 0.004759,
+      "share_percent": 0.04
+    }
+  ],
+  "summary_plot_path": "artifacts/models/shap_summary_plot.png"
+}

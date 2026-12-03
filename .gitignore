@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+
+# Generated reports
+reports/generated/
+
+# Large datasets and private files
+data/raw/
+data/private/
+
+# Binary files
+*.exe
+*.dll
+*.dylib
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+data/sample_programs/sample
+
+# Compiled sample binaries
+data/sample_programs/sample
+
+# Local evaluation datasets
+data/ember_eval_sample.npz
+
+# Raw datasets
+data/raw/
+artifacts/sample_ghidra_test.json
