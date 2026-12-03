@@ -50,6 +50,10 @@ The platform combines five major components:
 
 ![Model Evaluation](docs/screenshots/model_evaluation_summary.png)
 
+### Control-Flow Graph
+
+![Sample CFG](docs/screenshots/sample_cfg_graph.png)
+
 ## Technology Stack
 
 Python, Ghidra, LIEF, Scikit-learn, LightGBM, SHAP, Ollama, Streamlit, FastAPI and ReportLab.
@@ -64,6 +68,8 @@ python3 -m venv .venv
 source .venv/bin/activate
 
 python -m pip install -r requirements.txt
+
+```
 
 ## Run Dashboard
 
