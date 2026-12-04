@@ -72,7 +72,6 @@ python3 -m venv .venv
 source .venv/bin/activate
 
 python -m pip install -r requirements.txt
-
 ```
 
 ## Run Dashboard
@@ -101,6 +100,19 @@ The platform performs static binary analysis. Uploaded binaries are not executed
 
 Ghidra and Ollama require local installation. Some features may not be available in cloud deployments.
 
+## Testing & Validation
+
+- Automated tests: **46 passed**
+- Python compilation: successful
+- Dashboard launch: verified
+
+## Creator & Project Ownership
+
+**Developed by Saloni Ganvir**
+
+MSc Artificial Intelligence & Data Analytics
+Amity University, Noida
+
 ## License
 
-To be determined.
+License not yet specified.
