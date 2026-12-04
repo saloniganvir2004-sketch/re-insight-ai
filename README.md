@@ -42,6 +42,10 @@ The platform combines five major components:
 
 ## Screenshots
 
+### Dashboard Overview
+
+![RE-Insight AI dashboard overview](docs/screenshots/dashboard-overview.png)
+
 ### SHAP Explainability
 
 ![SHAP Summary](docs/screenshots/shap_global_summary.png)
